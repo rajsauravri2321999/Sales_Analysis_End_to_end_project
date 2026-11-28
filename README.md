@@ -118,4 +118,4 @@ sales-analysis-project/
 
 ## Author
 
-Saurav · Junior Data Analyst · *add your LinkedIn link here*
+Saurav · Junior Data Analyst · *https://www.linkedin.com/in/sauravraj001/*
