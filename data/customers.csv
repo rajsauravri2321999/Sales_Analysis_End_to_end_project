@@ -1,0 +1,201 @@
+customer_id,customer_name,segment,city,region,signup_date
+1,Aarav Reddy,Consumer,Delhi,North,2022-05-23
+2,Anjali Verma,Corporate,Delhi,North,2022-02-02
+3,Aditya Iyer,Consumer,Mumbai,West,2023-09-09
+4,Anjali Iyer,Corporate,Mumbai,West,2023-12-20
+5,Priya Iyer,Consumer,Ahmedabad,West,2022-10-12
+6,Isha Singh,Consumer,Mumbai,West,2022-06-09
+7,Arjun Verma,Consumer,Chennai,South,2022-04-10
+8,Neha Mehta,Consumer,Pune,West,2022-02-14
+9,Anjali Verma,Small Business,Jaipur,North,2023-01-23
+10,Anjali Reddy,Small Business,Delhi,North,2023-09-26
+11,Rajat Iyer,Corporate,Pune,West,2022-02-16
+12,Sanya Verma,Small Business,Chennai,South,2024-06-06
+13,Rahul Reddy,Consumer,Delhi,North,2024-05-04
+14,Isha Patel,Consumer,Pune,West,2023-11-18
+15,Aditya Mehta,Corporate,Kolkata,East,2023-07-01
+16,Isha Das,Consumer,Chennai,South,2023-10-18
+17,Kabir Patel,Small Business,Ahmedabad,West,2024-03-05
+18,Kabir Sharma,Small Business,Mumbai,West,2023-02-15
+19,Aditya Iyer,Small Business,Kolkata,East,2023-08-04
+20,Rohan Das,Consumer,Pune,West,2023-10-21
+21,Ananya Reddy,Consumer,Jaipur,North,2024-02-02
+22,Anjali Reddy,Corporate,Ahmedabad,West,2023-03-15
+23,Rahul Patel,Consumer,Lucknow,North,2022-05-22
+24,Pooja Verma,Corporate,Ahmedabad,West,2024-05-31
+25,Ananya Gupta,Corporate,Delhi,North,2023-03-09
+26,Aditya Singh,Consumer,Lucknow,North,2023-04-25
+27,Meera Nair,Small Business,Ahmedabad,West,2022-01-12
+28,Anjali Reddy,Corporate,Delhi,North,2022-12-15
+29,Sanya Singh,Consumer,Delhi,North,2022-01-04
+30,Vikram Gupta,Consumer,Kolkata,East,2022-04-19
+31,Vikram Mehta,Consumer,Kolkata,East,2023-01-18
+32,Anjali Nair,Small Business,Bengaluru,South,2023-09-06
+33,Pooja Sharma,Consumer,Pune,West,2023-01-07
+34,Kabir Sharma,Consumer,Kolkata,East,2023-08-04
+35,Aditya Das,Small Business,Delhi,North,2024-02-18
+36,Ananya Gupta,Corporate,Ahmedabad,West,2023-07-17
+37,Meera Nair,Small Business,Bengaluru,South,2023-03-10
+38,Anjali Iyer,Corporate,Chennai,South,2023-02-13
+39,Karan Nair,Consumer,Pune,West,2022-09-11
+40,Aditya Patel,Consumer,Chennai,South,2023-07-22
+41,Rajat Iyer,Consumer,Chennai,South,2023-12-26
+42,Kabir Verma,Small Business,Mumbai,West,2024-05-30
+43,Aditya Nair,Consumer,Pune,West,2023-11-17
+44,Rohan Nair,Consumer,Jaipur,North,2023-08-08
+45,Pooja Iyer,Corporate,Lucknow,North,2024-04-06
+46,Rohan Verma,Consumer,Hyderabad,South,2023-03-18
+47,Priya Singh,Consumer,Pune,West,2024-01-17
+48,Diya Sharma,Consumer,Mumbai,West,2022-12-14
+49,Kabir Iyer,Consumer,Delhi,North,2023-04-05
+50,Priya Gupta,Consumer,Bengaluru,South,2022-09-13
+51,Karan Nair,Consumer,Delhi,North,2023-10-30
+52,Aarav Verma,Small Business,Ahmedabad,West,2024-05-19
+53,Isha Singh,Consumer,Chennai,South,2022-08-07
+54,Vivaan Gupta,Consumer,Hyderabad,South,2023-02-04
+55,Karan Reddy,Consumer,Kolkata,East,2024-01-19
+56,Pooja Gupta,Consumer,Ahmedabad,West,2022-08-11
+57,Rajat Nair,Consumer,Mumbai,West,2022-11-18
+58,Vivaan Mehta,Consumer,Mumbai,West,2024-05-23
+59,Isha Sharma,Small Business,Ahmedabad,West,2022-03-24
+60,Aditya Mehta,Consumer,Bengaluru,South,2024-06-01
+61,Rahul Verma,Small Business,Chennai,South,2023-08-07
+62,Rajat Mehta,Consumer,Chennai,South,2022-03-25
+63,Rajat Mehta,Consumer,Hyderabad,South,2022-09-25
+64,Arjun Iyer,Consumer,Chennai,South,2022-05-15
+65,Karan Patel,Small Business,Kolkata,East,2022-03-16
+66,Karan Mehta,Small Business,Mumbai,West,2022-04-13
+67,Anjali Iyer,Consumer,Delhi,North,2022-05-16
+68,Aditya Iyer,Consumer,Pune,West,2022-06-11
+69,Anjali Reddy,Corporate,Jaipur,North,2024-04-06
+70,Aarav Nair,Consumer,Ahmedabad,West,2023-11-11
+71,Ananya Reddy,Consumer,Delhi,North,2022-04-20
+72,Ananya Reddy,Consumer,Ahmedabad,West,2022-08-04
+73,Rohan Reddy,Consumer,Pune,West,2022-09-15
+74,Aditya Singh,Small Business,Mumbai,West,2022-02-15
+75,Arjun Gupta,Corporate,Mumbai,West,2022-09-26
+76,Karan Nair,Corporate,Bengaluru,South,2023-07-29
+77,Diya Verma,Small Business,Mumbai,West,2023-12-09
+78,Anjali Sharma,Small Business,Bengaluru,South,2023-08-20
+79,Ananya Singh,Consumer,Ahmedabad,West,2022-11-12
+80,Vivaan Patel,Consumer,Pune,West,2022-09-13
+81,Neha Nair,Small Business,Delhi,North,2023-02-21
+82,Ananya Iyer,Small Business,Lucknow,North,2024-03-30
+83,Priya Sharma,Consumer,Bengaluru,South,2022-12-07
+84,Kabir Reddy,Consumer,Hyderabad,South,2023-12-20
+85,Rahul Sharma,Small Business,Delhi,North,2022-08-16
+86,Karan Patel,Consumer,Chennai,South,2024-03-25
+87,Kabir Sharma,Corporate,Chennai,South,2023-02-13
+88,Meera Verma,Small Business,Pune,West,2022-10-13
+89,Vikram Singh,Corporate,Pune,West,2024-05-13
+90,Arjun Sharma,Consumer,Ahmedabad,West,2022-09-25
+91,Rajat Reddy,Consumer,Bengaluru,South,2023-09-03
+92,Neha Patel,Consumer,Hyderabad,South,2023-06-08
+93,Rahul Mehta,Consumer,Delhi,North,2022-02-15
+94,Aarav Nair,Small Business,Hyderabad,South,2023-07-06
+95,Neha Singh,Consumer,Chennai,South,2023-11-12
+96,Sneha Patel,Corporate,Pune,West,2022-05-08
+97,Vikram Reddy,Corporate,Kolkata,East,2022-12-01
+98,Sanya Nair,Consumer,Hyderabad,South,2023-03-07
+99,Isha Mehta,Corporate,Hyderabad,South,2023-02-20
+100,Aarav Reddy,Consumer,Ahmedabad,West,2023-03-17
+101,Sneha Patel,Consumer,Lucknow,North,2023-03-29
+102,Vikram Das,Corporate,Chennai,South,2024-03-26
+103,Aditya Reddy,Consumer,Bengaluru,South,2023-10-11
+104,Arjun Verma,Small Business,Lucknow,North,2024-02-09
+105,Sanya Iyer,Small Business,Chennai,South,2022-05-31
+106,Vivaan Iyer,Small Business,Mumbai,West,2023-09-18
+107,Karan Singh,Small Business,Delhi,North,2023-08-13
+108,Rahul Das,Consumer,Chennai,South,2022-06-01
+109,Diya Singh,Consumer,Mumbai,West,2024-04-03
+110,Karan Sharma,Corporate,Ahmedabad,West,2024-05-18
+111,Karan Gupta,Small Business,Delhi,North,2023-11-15
+112,Anjali Mehta,Consumer,Ahmedabad,West,2024-02-13
+113,Sneha Nair,Consumer,Jaipur,North,2023-07-16
+114,Isha Das,Consumer,Jaipur,North,2024-02-09
+115,Meera Nair,Consumer,Chennai,South,2022-09-02
+116,Karan Verma,Corporate,Kolkata,East,2022-08-29
+117,Arjun Patel,Small Business,Kolkata,East,2022-03-24
+118,Ananya Iyer,Consumer,Bengaluru,South,2022-06-06
+119,Aditya Singh,Consumer,Chennai,South,2023-07-10
+120,Priya Sharma,Consumer,Jaipur,North,2023-03-07
+121,Rajat Sharma,Small Business,Hyderabad,South,2024-02-23
+122,Rahul Das,Consumer,Lucknow,North,2022-12-27
+123,Rahul Singh,Consumer,Kolkata,East,2024-01-23
+124,Sneha Iyer,Consumer,Ahmedabad,West,2022-10-07
+125,Pooja Sharma,Consumer,Hyderabad,South,2023-11-16
+126,Isha Das,Small Business,Hyderabad,South,2023-09-30
+127,Aarav Singh,Corporate,Ahmedabad,West,2023-11-10
+128,Aditya Singh,Consumer,Mumbai,West,2023-04-18
+129,Vivaan Reddy,Consumer,Bengaluru,South,2022-08-05
+130,Arjun Patel,Corporate,Jaipur,North,2023-01-24
+131,Priya Reddy,Small Business,Kolkata,East,2023-04-27
+132,Anjali Sharma,Small Business,Mumbai,West,2022-12-25
+133,Aditya Sharma,Corporate,Chennai,South,2022-09-11
+134,Aarav Mehta,Consumer,Chennai,South,2022-05-10
+135,Diya Mehta,Small Business,Jaipur,North,2023-04-22
+136,Neha Gupta,Corporate,Kolkata,East,2024-02-05
+137,Isha Reddy,Consumer,Delhi,North,2022-01-27
+138,Rajat Singh,Consumer,Kolkata,East,2024-01-03
+139,Aditya Mehta,Corporate,Chennai,South,2023-10-05
+140,Diya Reddy,Small Business,Chennai,South,2023-09-07
+141,Rajat Sharma,Consumer,Delhi,North,2023-03-15
+142,Aditya Nair,Corporate,Pune,West,2022-01-13
+143,Pooja Verma,Consumer,Hyderabad,South,2023-01-06
+144,Ananya Singh,Consumer,Jaipur,North,2023-06-19
+145,Sneha Nair,Corporate,Kolkata,East,2023-04-22
+146,Rajat Reddy,Consumer,Hyderabad,South,2022-09-09
+147,Meera Das,Consumer,Delhi,North,2023-04-21
+148,Sneha Singh,Consumer,Lucknow,North,2023-05-22
+149,Isha Das,Consumer,Pune,West,2024-03-27
+150,Arjun Reddy,Small Business,Kolkata,East,2023-12-20
+151,Anjali Sharma,Consumer,Kolkata,East,2022-07-15
+152,Kabir Singh,Consumer,Delhi,North,2024-02-16
+153,Pooja Das,Consumer,Chennai,South,2022-01-18
+154,Sanya Iyer,Consumer,Delhi,North,2022-09-07
+155,Rajat Patel,Consumer,Kolkata,East,2023-06-28
+156,Priya Nair,Consumer,Pune,West,2023-12-21
+157,Meera Reddy,Consumer,Jaipur,North,2022-05-04
+158,Arjun Verma,Corporate,Chennai,South,2024-02-20
+159,Rohan Iyer,Corporate,Bengaluru,South,2022-10-11
+160,Vikram Mehta,Consumer,Lucknow,North,2022-04-13
+161,Sanya Iyer,Consumer,Chennai,South,2022-11-06
+162,Anjali Gupta,Consumer,Mumbai,West,2022-02-25
+163,Sanya Gupta,Corporate,Ahmedabad,West,2024-02-10
+164,Diya Sharma,Corporate,Jaipur,North,2023-04-26
+165,Karan Patel,Consumer,Jaipur,North,2022-02-22
+166,Pooja Verma,Small Business,Kolkata,East,2023-02-15
+167,Aditya Mehta,Corporate,Jaipur,North,2022-02-24
+168,Ananya Mehta,Small Business,Bengaluru,South,2022-03-29
+169,Diya Nair,Corporate,Chennai,South,2023-09-13
+170,Sneha Iyer,Corporate,Lucknow,North,2023-01-25
+171,Karan Reddy,Small Business,Jaipur,North,2023-03-16
+172,Rajat Mehta,Consumer,Kolkata,East,2024-01-28
+173,Rohan Iyer,Consumer,Delhi,North,2022-03-25
+174,Kabir Gupta,Corporate,Bengaluru,South,2022-06-10
+175,Priya Das,Corporate,Mumbai,West,2023-04-27
+176,Vivaan Iyer,Consumer,Kolkata,East,2022-10-17
+177,Aditya Iyer,Small Business,Jaipur,North,2024-03-17
+178,Rohan Singh,Consumer,Lucknow,North,2022-08-19
+179,Meera Gupta,Consumer,Bengaluru,South,2022-06-19
+180,Sneha Mehta,Small Business,Kolkata,East,2023-03-26
+181,Karan Reddy,Corporate,Delhi,North,2022-10-06
+182,Anjali Das,Consumer,Ahmedabad,West,2023-09-05
+183,Priya Patel,Corporate,Mumbai,West,2022-01-27
+184,Kabir Mehta,Corporate,Delhi,North,2022-01-22
+185,Rajat Sharma,Corporate,Kolkata,East,2022-06-29
+186,Vikram Das,Small Business,Jaipur,North,2022-07-05
+187,Priya Das,Small Business,Lucknow,North,2023-04-27
+188,Priya Patel,Consumer,Pune,West,2022-04-18
+189,Arjun Singh,Corporate,Bengaluru,South,2022-10-23
+190,Anjali Sharma,Consumer,Hyderabad,South,2022-11-19
+191,Arjun Verma,Small Business,Kolkata,East,2023-02-18
+192,Aarav Nair,Consumer,Ahmedabad,West,2022-02-25
+193,Vikram Patel,Corporate,Chennai,South,2023-05-26
+194,Vivaan Iyer,Consumer,Jaipur,North,2022-05-15
+195,Karan Das,Consumer,Kolkata,East,2023-10-08
+196,Kabir Gupta,Consumer,Lucknow,North,2022-01-15
+197,Priya Verma,Consumer,Ahmedabad,West,2024-05-11
+198,Karan Verma,Corporate,Delhi,North,2022-06-07
+199,Sanya Nair,Corporate,Jaipur,North,2023-03-02
+200,Pooja Iyer,Consumer,Jaipur,North,2022-05-29

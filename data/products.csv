@@ -1,0 +1,21 @@
+product_id,product_name,category,unit_price,unit_cost
+1,Laptop Pro 15,Electronics,65000,48000
+2,Laptop Air 13,Electronics,52000,39000
+3,Smartphone X,Electronics,30000,22000
+4,Smartphone Lite,Electronics,15000,11000
+5,Wireless Earbuds,Electronics,4000,2200
+6,Smartwatch,Electronics,9000,6000
+7,Office Chair,Furniture,8500,5500
+8,Standing Desk,Furniture,18000,12000
+9,Bookshelf,Furniture,6500,4200
+10,Sofa Set,Furniture,32000,22000
+11,Notebook Pack,Stationery,350,180
+12,Pen Set,Stationery,250,110
+13,Desk Organizer,Stationery,700,380
+14,Printer Paper Ream,Stationery,450,300
+15,Whiteboard,Stationery,1800,1100
+16,Running Shoes,Apparel,3500,1800
+17,Formal Shirt,Apparel,1800,900
+18,Jacket,Apparel,4500,2400
+19,Backpack,Accessories,2200,1100
+20,Water Bottle,Accessories,600,250
