@@ -64,8 +64,8 @@ Orders span January 2024 to November 2025.
 2. **Validate** (`sql/01`): row counts, duplicate IDs, nulls, orphan records, text consistency, impossible values.
 3. **Model** (`sql/02`): convert data types, add primary and foreign keys.
 4. **Prepare** (`sql/03`): build the `sales_detail` view, one row per order item, with revenue, cost and profit calculated in one place.
-5. **Analyse** (`sql/04`): eight business questions.
-6. **Segment** (`sql/05`): RFM customer groups in the `customer_rfm` view.
+5. **Segment** (`sql/04`): RFM customer groups in the `customer_rfm` view.
+6. **Analyse** (`sql/05`): eight business questions.
 7. **Visualise:** three-page Power BI dashboard.
 
 **Metric definitions:** Revenue = quantity × unit price × (1 − discount %). Profit = revenue − quantity × unit cost. Revenue figures use delivered orders only.
