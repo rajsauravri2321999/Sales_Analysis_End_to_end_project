@@ -64,7 +64,7 @@ Orders span January 2024 to November 2025.
 2. **Validate** (`sql/01`): row counts, duplicate IDs, nulls, orphan records, text consistency, impossible values.
 3. **Model** (`sql/02`): convert data types, add primary and foreign keys.
 4. **Prepare** (`sql/03`): build the `sales_detail` view, one row per order item, with revenue, cost and profit calculated in one place.
-5. **Segment** (`sql/04`): RFM customer groups in the `customer_rfm` view.
+5. **Segment** (`sql/04`): RFM customer groups in the `rfm` view.
 6. **Analyse** (`sql/05`): eight business questions.
 7. **Visualise:** three-page Power BI dashboard.
 
@@ -89,32 +89,25 @@ Full write-up: [`docs/manager_summary.md`](docs/manager_summary.md)
 | Products and Discounts | Top 5 products, margin by discount level, discount table |
 | Customers | RFM group size and revenue share, At Risk customer list |
 
-Add your screenshots to the `dashboard/` folder and link them here:
-
-```
-![Executive Overview](dashboard/page1_overview.png)
-![Products and Discounts](dashboard/page2_products_discounts.png)
-![Customers](dashboard/page3_customers.png)
-```
 
 ## Repository structure
 
 ```
 sales-analysis-project/
 ├── data/            # four CSV files
-├── sql/             # 01 checks, 02 types and keys, 03 view, 04 analysis, 05 RFM
+├── sql/             # 01 checks, 02 types and keys, 03 view, 04 RFM, 05 Analysis
 ├── python/          # generate_data.py (reproduces the CSVs exactly, seed 42)
-├── dashboard/       # Power BI screenshots (and .pbix if you wish)
+├── dashboard/       # Power BI screenshots, .pbix file
 ├── docs/            # manager_summary.md
 └── README.md
 ```
 
 ## How to reproduce
 
-1. Create a database named `Sales Analysis` in MySQL.
+1. Create a database named `sales_analysis` in MySQL.
 2. Import the CSVs from `data/` (for example with MySQL Workbench's Table Data Import Wizard).
 3. Run the scripts in `sql/` in numeric order.
-4. In Power BI Desktop, connect to MySQL (this needs MySQL Connector/NET 8.0.x) and load the `sales_detail` and `customer_rfm` views.
+4. In Power BI Desktop, connect to MySQL (this needs MySQL Connector/NET 8.0.x) and load the `sales_detail` and `rfm` views.
 5. Optional: regenerate the data with `cd python && python generate_data.py`.
 
 ## Limitations
